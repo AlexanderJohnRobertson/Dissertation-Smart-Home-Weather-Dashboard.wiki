@@ -214,3 +214,16 @@ Figure 7 - The Smart House Weather Dashboard landing page is loaded when you ent
 Figure 8 - Stopping Smart House Weather Dashboard containers in Docker Desktop.
 <img width="452" alt="Picture9" src="https://github.com/user-attachments/assets/0336755d-0c93-45ec-b4fb-c1066f3f0366" />
 Figure 9 - Using docker stop commands using the Command Prompt / PowerShell / Terminal
+
+== Using the Smart House Weather Dashboard ==
+=== Viewing the home page dashboard ===
+Viewing the home page dashboard
+# Go to [[https://dissertation-smart-home-weather-dashboard.onrender.com/]] to view the dashboard landing page.
+# You will be able to view the outdoor temperature and humidity of the Digitech Smart House.
+<img width="452" alt="Picture10" src="https://github.com/user-attachments/assets/25fe5917-d19e-4665-aeec-91db182975e3" />
+Figure 10 - Smart House Weather Dashboard Landing Page with outdoor temperature and humidity.
+# Change the temperature between Celsius and Fahrenheit using the C/F toggle switch.
+<img width="452" alt="Picture11" src="https://github.com/user-attachments/assets/6ec559c5-8eb4-41de-90cd-99b1e177f4e6" />
+Figure 11 - Temperature in Celsius
+<img width="452" alt="Picture12" src="https://github.com/user-attachments/assets/b3eba80d-1ea6-4717-9ff6-42a46c53fd43" />
+Figure 12 - Temperature in Fahrenheit
