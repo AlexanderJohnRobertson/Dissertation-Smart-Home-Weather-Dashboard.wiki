@@ -11,3 +11,65 @@ You must comply with the following permissions, conditions and limitations when 
 The GNU Affero General Public License Agreement is available here: https://www.gnu.org/licenses/agpl-3.0.en.html 
 Alternative links to license agreement: 
 
+{| class="wikitable"
+|+ Comparison Table
+|-
+! Permissions !! Conditions !! Limitations
+|-
+| Commercial Use is Authorised || You Must Disclose the Original Source || Liability – We cannot be held liable for any damage or data loss caused by modifications.
+|-
+| Distribution is Authorised || You Must Include License and Copyright Notice || Warranty – Modified code is not covered by warranty.
+|-
+| Modification is Authorised || Network use is Distribution || 
+|-
+| Patent Use is Authorised || You Must Use the Same License || 
+|-
+| Private Use is Authorised || You Must State Changes (Choose an open source license, 2007) || 
+|}
+
+== Terms of Use ==
+IMPORTANT – YOU MUST AGREE TO THE TERMS OF USE BEFORE YOU CAN USE THE SMART HOUSE WEATHER DASHBOARD IN ANY WAY.
+# You must accept the license agreement (see above).
+# You must comply with the license agreement and must not violate it or else you could face legal action under U.K. law, international law, and local laws in the country you are using this software.
+# You must not violate the terms of use or else you could face legal action under U.K. law, international law, and local laws in the country you are using this software.
+# You must not use the Smart House Weather Dashboard for illegal purposes or to support criminal activity.
+# You must not modify and redistribute the Smart House Weather Dashboard by inserting malicious code in any language into the source code to turn it into malware. This includes but not limited to:
+## Viruses
+## Trojans	
+## Worms
+## Adware and Malvertising
+## Spyware
+## Ransomware
+## Rootkits
+## Browser Hijackers
+## Potentially Unwanted Programs
+## Cryptominers
+## Keyloggers
+## Password Stealers
+## Hack tools.
+## Browser Hijackers
+## Links to third party malware websites, scam websites and spam websites
+## Spambots, Bots and Botnets
+## Exploits
+## Backdoors
+## Logic Bombs
+## (Distributed) Denial of Service Attack
+## Fileless Malware
+# You must comply the relevant laws and regulations of the country(s) you are using the Smart House Weather Dashboard in and not break them. Failure to comply can result in civil and criminal prosecution. These include:
+## Data Protection Act and General Data Protection Regulations
+## Computer Misuse Act
+## Communications Act and Malicious Communications Act
+## Telecommunications Act.
+# You must not use the Smart House Weather Dashboard or modify it in a way to facilitate cybercrimes. This includes but is not limited to:
+## Malware (see above for examples)
+## Break the laws listed above.
+## Hacking
+## Spying and espionage
+## Identity Theft
+## Any type of fraud
+## Phishing
+## Spam
+## Scams
+## You must not redistribute this software with a proprietary license and sell it for money and pretend it is your own or with any other type of license. The license must stay the same.
+# As the software is currently free, you must not sell it for any amount of money.
+
