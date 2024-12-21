@@ -181,3 +181,7 @@ Before installing the Smart House Weather Dashboard, the prerequisite software m
 ** Fedora Download: [[https://www.fedoraproject.org/en/workstation/download and https://docs.fedoraproject.org/en-US/fedora/latest/fedora-downloads-info/]] 
 ** Arch Linux Documentation: [[https://wiki.archlinux.org/]] and [[https://wiki.archlinux.org/title/Installation_guide]] 
 ** Arch Linux Download: [[https://archlinux.org/download/]] 
+
+== Setup Render.com Deployment ==
+To set up the Render.com deployment, you just need a device that connects to the internet and a recent version of a web browser installed.
+The Smart House Weather Dashboard is available on Render.com here: [[https://dissertation-smart-home-weather-dashboard.onrender.com/]] .
