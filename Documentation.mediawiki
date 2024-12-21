@@ -210,7 +210,7 @@ Figure 6 - Docker Desktop after running the Smart House Weather Dashboard contai
 ![Picture7](https://github.com/user-attachments/assets/22c9ea19-084d-4bcd-b7a9-c0d2a6b0d23b)
 Figure 7 - The Smart House Weather Dashboard landing page is loaded when you enter localhost:<container port number> e.g. localhost:5000 into the address bar in your web browser.
 # To stop the Smart House Weather Dashboard Docker containers, Click the Stop ◼ buttons below the Actions tab on the Containers page on Docker Desktop or type docker stop <container_id> where <container_id> is the ID number or name of the container. See the two screenshots below for an example.
-![Picture8](https://github.com/user-attachments/assets/be36ea81-0c67-48a9-acd9-2def39fa52a6)
+<img width="452" alt="Picture9" src="https://github.com/user-attachments/assets/d9f1bf30-54d6-4ba7-ae36-1e7b753037ef" />
 Figure 8 - Stopping Smart House Weather Dashboard containers in Docker Desktop.
 <img width="452" alt="Picture9" src="https://github.com/user-attachments/assets/0336755d-0c93-45ec-b4fb-c1066f3f0366" />
 Figure 9 - Using docker stop commands using the Command Prompt / PowerShell / Terminal
