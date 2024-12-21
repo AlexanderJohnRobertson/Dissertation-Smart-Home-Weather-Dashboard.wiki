@@ -1,0 +1,3 @@
+= SMART HOUSE WEATHER DASHBOARD DOCUMENTATION =
+== Documentation for the Smart House Weather Dashboard EULA and User Manual ==
+=== Author: S275931 ==
