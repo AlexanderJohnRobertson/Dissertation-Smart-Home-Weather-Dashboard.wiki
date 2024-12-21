@@ -217,3 +217,24 @@ Figure 10 - Smart House Weather Dashboard Landing Page with outdoor temperature 
 Figure 11 - Temperature in Celsius
 <img width="452" alt="Picture12" src="https://github.com/user-attachments/assets/b3eba80d-1ea6-4717-9ff6-42a46c53fd43" />
 Figure 12 - Temperature in Fahrenheit
+
+=== Viewing the Digitech Smart House Temperature ===
+# Click the “Details” button on the temperature tile. <img width="452" alt="Picture13" src="https://github.com/user-attachments/assets/6cce2dd8-3ff3-411f-b497-a7255d265e45" />Figure 13 - Click the Details button on Outdoor Temperature tile.
+
+
+# View the indoor and outdoor smart house temperatures.<img width="452" alt="Picture14" src="https://github.com/user-attachments/assets/ff8904e9-8566-4a82-9463-c1910348515f" />Figure 14 - Indoor and outdoor temperature at top of temperature page.
+
+
+# Change the temperatures between Celsius and Fahrenheit using the C/F toggle switches.<img width="452" alt="Picture15" src="https://github.com/user-attachments/assets/9308300b-b629-47d2-b962-093b85850b5f" />Figure 15 - Temperatures in Celsius.<img width="452" alt="Picture16" src="https://github.com/user-attachments/assets/f570a50c-201f-46a8-abf9-dfcabb3c4dbf" />Figure 16 - Temperatures in Fahrenheit.
+
+# View the hourly outdoor temperature graph. The X axis is time in hours and the Y axis is temperature in Celsius.<img width="452" alt="Picture17" src="https://github.com/user-attachments/assets/659af0d9-f38b-4331-be65-3d34ca831c42" />Figure 17 - Hourly temperature graph.
+
+
+# Zoom in and out on the hourly outdoor temperature for more detailed view of a specific temperature range.<img width="452" alt="Picture18" src="https://github.com/user-attachments/assets/e665f212-4531-4f73-8dbf-8e07bc71af2a" />Figure 18 - Hourly temperature graph zoomed out.<img width="452" alt="Picture20" src="https://github.com/user-attachments/assets/83fc3f5f-1f17-4854-a44d-a9dcc6d6c6f1" />Figure 19 - Hourly temperature graph zoomed in using slider at top of graph.
+
+# View the daily temperature graph for outdoor temperatures over the last 30 days. The X axis is days and the Y axis is temperature in Celsius.<img width="452" alt="Picture21" src="https://github.com/user-attachments/assets/83304677-be3b-4100-ab16-24732ea2e7f2" />Figure 20 - Daily temperature graph (Last 30 Days).
+
+# View the monthly temperature graph for outdoor temperatures over the last 12 months. The X axis is months and the Y axis is temperature in Celsius.<img width="452" alt="Picture22" src="https://github.com/user-attachments/assets/e26ee4b9-4b4d-4802-b0d4-1ed29d400d05" />Figure 21 - Monthly temperature graph (Last 12 Months).
+
+# Click the back button to go back to the previous page – only on desktop devices. On mobile devices – use the browser back button or swipe backwards on the screen.<img width="452" alt="Picture23" src="https://github.com/user-attachments/assets/779a76ed-e363-4cf5-9e44-72f63287ac33" />Figure 22 - Back button.
+
