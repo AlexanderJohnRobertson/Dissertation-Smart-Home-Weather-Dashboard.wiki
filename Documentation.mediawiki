@@ -132,7 +132,7 @@ This section provides Installation instructions for the Smart House Weather Dash
 
 Before installing the Smart House Weather Dashboard, the prerequisite software must be installed first:
 * For Docker installation and setup instructions, visit the official Docker website:
-** Install Docker on Windows: https://docs.docker.com/desktop/install/windows-install/ 
+** Install Docker on Windows: [[https://docs.docker.com/desktop/install/windows-install/]] 
 ** Install Docker on macOS: https://docs.docker.com/desktop/install/mac-install/ 
 ** Install Docker on Linux: https://docs.docker.com/desktop/install/linux-install/ , https://docs.docker.com/desktop/install/debian/ , https://docs.docker.com/desktop/install/fedora/ , https://docs.docker.com/desktop/install/ubuntu/ , https://docs.docker.com/desktop/install/archlinux/ . 
 ** Full Docker Documentation: https://docs.docker.com/manuals/ 
