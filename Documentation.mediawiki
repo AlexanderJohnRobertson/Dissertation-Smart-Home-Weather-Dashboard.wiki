@@ -208,7 +208,7 @@ Figure 9 - Using docker stop commands using the Command Prompt / PowerShell / Te
 == Using the Smart House Weather Dashboard ==
 === Viewing the home page dashboard ===
 Viewing the home page dashboard
-# Go to [[https://dissertation-smart-home-weather-dashboard.onrender.com/]] to view the dashboard landing page.
+# Go to [[https://dissertation-smart-home-weather-dashboard.onrender.com/]] or localhost:<port-number> on Docker deployments to view the dashboard landing page.
 # You will be able to view the outdoor temperature and humidity of the Digitech Smart House.
 <img width="452" alt="Picture10" src="https://github.com/user-attachments/assets/25fe5917-d19e-4665-aeec-91db182975e3" />
 Figure 10 - Smart House Weather Dashboard Landing Page with outdoor temperature and humidity.
