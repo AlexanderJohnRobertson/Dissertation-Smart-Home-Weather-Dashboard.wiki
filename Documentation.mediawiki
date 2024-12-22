@@ -256,3 +256,42 @@ Figure 12 - Temperature in Fahrenheit
 
 # Click the back button to go back to the previous page – only on desktop devices. On mobile devices – use the browser back button or swipe backwards on the screen.<img width="452" alt="Picture31" src="https://github.com/user-attachments/assets/a2828bd6-8f9e-429b-8043-f8f1033cb432" />Figure 30 - Back button.
 
+=== Viewing the Weather Dashboard ===
+#
+## Click the WEATHER tab on the navbar on desktop devices.<img width="452" alt="Picture32" src="https://github.com/user-attachments/assets/c5c9c86a-0042-4f3b-85bf-3955cc726833" />Figure 31 - Smart House Navbar<img width="452" alt="Picture33" src="https://github.com/user-attachments/assets/12927760-d906-4ca6-9407-fe19eedd8549" />Figure 32 - Closeup of navbar.
+
+## Click the hamburger menu (3 horizontal lines in the top right corner).<img width="296" alt="Picture34" src="https://github.com/user-attachments/assets/0876a1ec-1fec-4dd0-9cba-bcc98d77bf6c" />Figure 33 - hamburger menu as seen on mobile devices.
+
+## Click the WEATHER button on the menu that appears.<img width="312" alt="Picture35" src="https://github.com/user-attachments/assets/4e5c42a8-05e2-45d4-898c-77ae9a5075e7" />Figure 34 - Select "Weather" on hamburger menu.
+
+# View the main weather dashboard – You will be able to see the following weather data:
+* Actual Temperature
+* Feels Like Temperature
+* Weather Conditions
+* UV Index
+* Humidity
+* Wind Speed
+* Wind Direction with compass
+* Air Pressure
+* Air Pollution Level
+* Precipitation Probability and Precipitation Type
+* Pollen Count for Tree, Weed and Grass pollen.
+* Visibility
+* Weather map (precipitation) with link to view more detailed weather maps.<img width="452" alt="Picture36" src="https://github.com/user-attachments/assets/372e7638-6a66-4de9-8cef-9ae9602981d7" />Figure 35 - Weather Dashboard page.<img width="452" alt="Picture37" src="https://github.com/user-attachments/assets/672733a0-6859-45cc-98f0-e3c7983467fd" />Figure 36 - Main weather dashboard.<img width="289" alt="Picture38" src="https://github.com/user-attachments/assets/9266e929-958d-4d7e-8d7c-4166fc9afb29" />Figure 37 - Main weather dashboard viewed on mobile device.N.B. If the pollen API is unavailable then an error message will appear in the Pollen Count Tile instead of the Pollen Count.
+
+# View the date, time, clock, and calendar widget to the right of the weather dashboard. Please note that this is only available on desktop devices and will not be visible on mobile devices or where the screen size is too small or the resolution is too low.<img width="235" alt="Picture39" src="https://github.com/user-attachments/assets/97d8d2b2-3f1d-4ba2-93a1-d1963109daa4" />Figure 38 - Date and Time dashboard.
+
+# Switch between Celsius and Fahrenheit using the C/F toggle switches for Temperature and Feels Like.<img width="452" alt="Picture40" src="https://github.com/user-attachments/assets/57013c15-9d8a-4dab-96db-c07462f9e425" />Figure 39 - Temperature and Feels Like in Celsius.<img width="452" alt="Picture41" src="https://github.com/user-attachments/assets/83a0d2d3-02ec-44eb-8be1-f8161b88e11a" />Figure 40 - Temperature and Feels Like in Fahrenheit.
+
+# Switch between miles per hour and kilometres per hour using the mph/kmh toggle switches for Wind Speed.<img width="187" alt="Picture42" src="https://github.com/user-attachments/assets/8d1e5c47-9d72-46c8-a18e-c5131a4e1350" />Figure 41 - Wind speed in mph.<img width="186" alt="Picture43" src="https://github.com/user-attachments/assets/355b0cc9-4180-48f8-aa10-f06bcf3d2ba2" />Figure 42 - Wind speed in km/h.
+
+# Switch between miles and kilometres using the miles/kilometres toggle switches for Visibility.<img width="183" alt="Picture44" src="https://github.com/user-attachments/assets/4ff19484-7818-4f25-ab4d-e7c41ac43903" />Figure 43 - Visibility in miles<img width="184" alt="Picture45" src="https://github.com/user-attachments/assets/ebe7d726-bb3a-4b92-8f96-026a9487769f" />
+Figure 44 - Visibility in Kilometres.
+
+# View the hourly weather forecast. This is scrollable on smaller sized screens and mobile devices. It displays the time in hours, temperature, and weather conditions as a relevant icon.<img width="452" alt="Picture46" src="https://github.com/user-attachments/assets/e16fdd16-3e54-4a34-81e5-33a3bb1e363a" />Figure 45 - Hourly weather forecast.<img width="452" alt="Picture47" src="https://github.com/user-attachments/assets/273cce53-54cc-4d82-8840-674ff696cb2b" />Figure 46 - Hourly weather forecast on mobile device.
+
+# View the 5-day daily weather forecast. It displays the day, temperature in Celsius, weather conditions icon, precipitation chance, wind speed in mph, wind direction and humidity in percentage.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/b552ed1f-7038-49d1-976e-5a1cc2d9a2e7" />Figure 47 - Daily weather forecast.<img width="178" alt="Picture49" src="https://github.com/user-attachments/assets/598adaa6-a509-4dbe-a2e3-7c9aca7959ad" />Figure 48 - Daily weather forecast on mobile device
+
+
+
+
