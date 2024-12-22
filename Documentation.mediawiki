@@ -296,6 +296,39 @@ N.B. If the pollen API is unavailable then an error message will appear in the P
 
 # View the 5-day daily weather forecast. It displays the day, temperature in Celsius, weather conditions icon, precipitation chance, wind speed in mph, wind direction and humidity in percentage.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/b552ed1f-7038-49d1-976e-5a1cc2d9a2e7" />Figure 47 - Daily weather forecast.<img width="178" alt="Picture49" src="https://github.com/user-attachments/assets/598adaa6-a509-4dbe-a2e3-7c9aca7959ad" />Figure 48 - Daily weather forecast on mobile device
 
-
+=== Viewing the Weather Maps ===
+# Click the “View Full Weather Map” button on the Weather Maps tile on the weather dashboard.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/f8c8b440-deae-4659-8e5d-a69c71022897" />
+Figure 49 - Click "View Full Weather Map" on the weather map tile.
+<img width="202" alt="Picture51" src="https://github.com/user-attachments/assets/c7ce1dc5-e30c-451a-b252-d533ce4b5bf5" />
+Figure 50 - Click "View Full Weather Map" on the weather map tile.
+# The weather maps page will have loaded.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/b35d7bd8-7c19-4670-932b-ffcb5fac634d" />
+Figure 51 - Weather Maps page.
+# View, zoom and move around the Precipitation Map. This map shows the location of precipitation and type of precipitation (rain, freezing rain, mixed ice, snow, wet snow, and rain with snow).
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/17dd6412-d69d-4e8a-a75c-f40e61c89b65" />
+Figure 52 - Precipitation Map.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/24977374-88cd-47d7-b1f8-563bf0e2a0b3" />
+Figure 53 - Precipitation Map zoomed out.
+# View, zoom and move around the Temperature Map. This map shows the temperature in Celsius.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/96a64873-5712-4ffd-a8bf-8d5d9ef8c6e6" />
+Figure 54 - Temperature Map.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/ae14c939-d110-417f-8130-a980d8002cf0" />
+Figure 55 - Temperature Map zoomed out.
+# View, zoom and move around the Wind Map. This map shows the wind speed in knots and the wind direction as arrows.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/11c09341-222c-40c7-9664-42d9c3d94193" />
+Figure 56 - Wind Map.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/1cb42a9b-7aaf-48a1-8dfe-4d12603d847e" />
+Figure 57 - Wind Map zoomed out.
+# View, zoom and move around the Air Quality Map. This map shows the Air Quality as PM2.5 in micrograms per cubic meter.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/ddee953c-40bd-4008-87fb-f6b6116f4e22" />
+Figure 58 - Air Quality Map.
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/fd040f0c-bec7-4996-838a-0f701f40707c" />
+Figure 59 - Air Quality Map zoomed out.
+# View, zoom and move around the Radar Map to locate precipitation and estimate its type
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/29f2cf3b-e13d-48b7-abb7-883812c45076" />
+Figure 60 - Radar Map
+<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/cdfca780-7e47-4f71-8515-6c9d5bd7eafd" />
+Figure 61 - Radar Map zoomed out.
 
 
