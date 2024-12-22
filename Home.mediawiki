@@ -1,1 +1,3 @@
 Welcome to the Dissertation-Smart-Home-Weather-Dashboard wiki!
+
+= Click here for [[Documentation]] ==
