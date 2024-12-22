@@ -314,8 +314,8 @@ N.B. If the pollen API is unavailable then an error message will appear in the P
 
 == References ==
 
-* Apple (2024) Safari Support. 
-Available at: [[https://support.apple.com/safari]] (Accessed 21 December 2024).
+* Apple (2024) Safari Support. Available at: [[https://support.apple.com/safari]] (Accessed 21 December 2024).
+
 
 *Choose an open source license (2007) GNU Affero General Public License v3.0. Available at: [[https://choosealicense.com/licenses/agpl-3.0/]] (Accessed 21 December 2024).
 
