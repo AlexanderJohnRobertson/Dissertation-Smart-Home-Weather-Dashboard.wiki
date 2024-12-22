@@ -238,3 +238,19 @@ Figure 12 - Temperature in Fahrenheit
 
 # Click the back button to go back to the previous page – only on desktop devices. On mobile devices – use the browser back button or swipe backwards on the screen.<img width="452" alt="Picture23" src="https://github.com/user-attachments/assets/779a76ed-e363-4cf5-9e44-72f63287ac33" />Figure 22 - Back button.
 
+
+=== Viewing the Digitech Smart House Humidity ===
+# Click the “Details” button on the humidity tile.<img width="452" alt="Picture24" src="https://github.com/user-attachments/assets/290c32c4-c541-4f7c-8df0-f19c8bc51c18" />Figure 23 - Click Details button on Outdoor Humidity tile.
+
+# View the indoor and outdoor smart house humidities.<img width="452" alt="Picture25" src="https://github.com/user-attachments/assets/6dce9e46-e309-40e6-90bb-14e23a2d8feb" />Figure 24 - Indoor and outdoor humidity at top of Humidity page.
+
+# View the hourly humidity graph. The X axis is time in hours and the Y axis is humidity in percentage.<img width="452" alt="Picture26" src="https://github.com/user-attachments/assets/3012e3cc-4ca0-457e-a176-117f20d1622a" />Figure 25 - Hourly humidity graph (Last 24 Hours).
+
+# Zoom in and out on the hourly outdoor humidity for more detailed view of a specific temperature range.<img width="452" alt="Picture27" src="https://github.com/user-attachments/assets/29cdf7a4-1101-4303-8d6e-cdcc87a51e4c" />Figure 26 - Hourly humidity graph zoomed out<img width="452" alt="Picture28" src="https://github.com/user-attachments/assets/18103006-8ad4-4d81-a96e-d0e987694e28" />Figure 27 - Hourly humidity graph zoomed in using slider at top of graph
+
+# View the daily humidity graph for outdoor humidities over the last 30 days. The X axis is days and the Y axis is humidity in percentage.<img width="452" alt="Picture29" src="https://github.com/user-attachments/assets/a626faa8-a5b4-456c-a799-8db4ac972000" /> Figure 28 - Daily humidity graph (Last 30 Days).
+
+# View the monthly humidity graph for outdoor humidities over the last 12 months. The X axis is months and the Y axis is humidity in percentage.<img width="452" alt="Picture30" src="https://github.com/user-attachments/assets/907cb7e7-dae0-44ca-a8ac-d03ae5efc799" />Figure 29 - Monthly humidity graph (Last 12 Months).
+
+# Click the back button to go back to the previous page – only on desktop devices. On mobile devices – use the browser back button or swipe backwards on the screen.<img width="452" alt="Picture31" src="https://github.com/user-attachments/assets/a2828bd6-8f9e-429b-8043-f8f1033cb432" />Figure 30 - Back button.
+
