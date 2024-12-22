@@ -306,8 +306,8 @@ N.B. If the pollen API is unavailable then an error message will appear in the P
 # View, zoom and move around the Temperature Map. This map shows the temperature in Celsius.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/96a64873-5712-4ffd-a8bf-8d5d9ef8c6e6" />Figure 54 - Temperature Map.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/ae14c939-d110-417f-8130-a980d8002cf0" />Figure 55 - Temperature Map zoomed out.
 
 # View, zoom and move around the Wind Map. This map shows the wind speed in knots and the wind direction as arrows.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/11c09341-222c-40c7-9664-42d9c3d94193" />
-Figure 56 - Wind Map.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/1cb42a9b-7aaf-48a1-8dfe-4d12603d847e" />
-Figure 57 - Wind Map zoomed out.
+Figure 56 - Wind Map.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/1cb42a9b-7aaf-48a1-8dfe-4d12603d847e" />Figure 57 - Wind Map zoomed out.
+
 
 # View, zoom and move around the Air Quality Map. This map shows the Air Quality as PM2.5 in micrograms per cubic meter.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/ddee953c-40bd-4008-87fb-f6b6116f4e22" />Figure 58 - Air Quality Map.<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/fd040f0c-bec7-4996-838a-0f701f40707c" />
 Figure 59 - Air Quality Map zoomed out.
