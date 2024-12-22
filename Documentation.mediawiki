@@ -285,8 +285,8 @@ Figure 12 - Temperature in Fahrenheit
 
 # Switch between miles per hour and kilometres per hour using the mph/kmh toggle switches for Wind Speed.<img width="187" alt="Picture42" src="https://github.com/user-attachments/assets/8d1e5c47-9d72-46c8-a18e-c5131a4e1350" />Figure 41 - Wind speed in mph.<img width="186" alt="Picture43" src="https://github.com/user-attachments/assets/355b0cc9-4180-48f8-aa10-f06bcf3d2ba2" />Figure 42 - Wind speed in km/h.
 
-# Switch between miles and kilometres using the miles/kilometres toggle switches for Visibility.<img width="183" alt="Picture44" src="https://github.com/user-attachments/assets/4ff19484-7818-4f25-ab4d-e7c41ac43903" />Figure 43 - Visibility in miles<img width="184" alt="Picture45" src="https://github.com/user-attachments/assets/ebe7d726-bb3a-4b92-8f96-026a9487769f" />
-Figure 44 - Visibility in Kilometres.
+# Switch between miles and kilometres using the miles/kilometres toggle switches for Visibility.<img width="183" alt="Picture44" src="https://github.com/user-attachments/assets/4ff19484-7818-4f25-ab4d-e7c41ac43903" />Figure 43 - Visibility in miles<img width="184" alt="Picture45" src="https://github.com/user-attachments/assets/ebe7d726-bb3a-4b92-8f96-026a9487769f" />Figure 44 - Visibility in Kilometres.
+
 
 # View the hourly weather forecast. This is scrollable on smaller sized screens and mobile devices. It displays the time in hours, temperature, and weather conditions as a relevant icon.<img width="452" alt="Picture46" src="https://github.com/user-attachments/assets/e16fdd16-3e54-4a34-81e5-33a3bb1e363a" />Figure 45 - Hourly weather forecast.<img width="452" alt="Picture47" src="https://github.com/user-attachments/assets/273cce53-54cc-4d82-8840-674ff696cb2b" />Figure 46 - Hourly weather forecast on mobile device.
 
