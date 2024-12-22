@@ -249,7 +249,7 @@ Figure 12 - Temperature in Fahrenheit
 # Zoom in and out on the hourly outdoor humidity for more detailed view of a specific temperature range.<img width="452" alt="Picture27" src="https://github.com/user-attachments/assets/29cdf7a4-1101-4303-8d6e-cdcc87a51e4c" />Figure 26 - Hourly humidity graph zoomed out<img width="452" alt="Picture28" src="https://github.com/user-attachments/assets/18103006-8ad4-4d81-a96e-d0e987694e28" />Figure 27 - Hourly humidity graph zoomed in using slider at top of graph
 
 # View the daily humidity graph for outdoor humidities over the last 30 days. The X axis is days and the Y axis is humidity in percentage.
-<img width="452" alt="Picture27" src="(https://github.com/user-attachments/assets/5398bf4e-ce44-4a8c-9565-77631e7274d7" />
+<img width="452" alt="Picture27" src="https://github.com/user-attachments/assets/5398bf4e-ce44-4a8c-9565-77631e7274d7" />
  Figure 28 - Daily humidity graph (Last 30 Days).
 
 # View the monthly humidity graph for outdoor humidities over the last 12 months. The X axis is months and the Y axis is humidity in percentage.<img width="452" alt="Picture30" src="https://github.com/user-attachments/assets/907cb7e7-dae0-44ca-a8ac-d03ae5efc799" />Figure 29 - Monthly humidity graph (Last 12 Months).
