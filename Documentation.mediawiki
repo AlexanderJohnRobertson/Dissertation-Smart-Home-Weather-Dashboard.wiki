@@ -278,12 +278,7 @@ Figure 12 - Temperature in Fahrenheit
 * Pollen Count for Tree, Weed and Grass pollen.
 * Visibility
 * Weather map (precipitation) with link to view more detailed weather maps.
-<img width="452" alt="Picture36" src="https://github.com/user-attachments/assets/372e7638-6a66-4de9-8cef-9ae9602981d7" />Figure 35 - Weather Dashboard page.<img width="452" alt="Picture37" src="https://github.com/user-attachments/assets/672733a0-6859-45cc-98f0-e3c7983467fd" />Figure 36 - Main weather dashboard. <img width="452" alt="Picture38" align="left" src="https://github.com/user-attachments/assets/9266e929-958d-4d7e-8d7c-4166fc9afb29" />
-
-Figure 37 - Main weather dashboard viewed on mobile device.
-
-N.B. If the pollen API is unavailable then an error message will appear in the Pollen Count Tile instead of the Pollen Count.
-
+<img width="452" alt="Picture36" src="https://github.com/user-attachments/assets/372e7638-6a66-4de9-8cef-9ae9602981d7" />Figure 35 - Weather Dashboard page.<img width="452" alt="Picture37" src="https://github.com/user-attachments/assets/672733a0-6859-45cc-98f0-e3c7983467fd" />Figure 36 - Main weather dashboard. 
 
 
 # View the date, time, clock, and calendar widget to the right of the weather dashboard. Please note that this is only available on desktop devices and will not be visible on mobile devices or where the screen size is too small or the resolution is too low.<img width="235" alt="Picture39" src="https://github.com/user-attachments/assets/97d8d2b2-3f1d-4ba2-93a1-d1963109daa4" />Figure 38 - Date and Time dashboard.
