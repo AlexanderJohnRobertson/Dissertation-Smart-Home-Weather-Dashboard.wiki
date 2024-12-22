@@ -312,7 +312,44 @@ N.B. If the pollen API is unavailable then an error message will appear in the P
 
 # View, zoom and move around the Radar Map to locate precipitation and estimate its type<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/29f2cf3b-e13d-48b7-abb7-883812c45076" />Figure 60 - Radar Map<img width="452" alt="Picture48" src="https://github.com/user-attachments/assets/cdfca780-7e47-4f71-8515-6c9d5bd7eafd" />Figure 61 - Radar Map zoomed out.
 
+== References ==
 
+Apple (2024) Safari Support. 
+Available at: [[https://support.apple.com/safari]]
+(Accessed 21 December 2024).
+Choose an open source license (2007) GNU Affero General Public License v3.0. 
+Available at: [[https://choosealicense.com/licenses/agpl-3.0/]]
+(Accessed 21 December 2024).
+Docker, Inc. (2024) Docker Docs - Install Docker Desktop on Linux. 
+Available at: [[https://docs.docker.com/desktop/install/linux-install/]]
+(Accessed 21 December 2024).
+Docker, Inc. (2024) Docker Docs - Install Docker Desktop on Mac. 
+Available at: [[https://docs.docker.com/desktop/install/mac-install/]]
+(Accessed 21 December 2024).
+Docker, Inc. (2024) Docker Docs - Install Docker Desktop on Windows. 
+Available at: [[https://docs.docker.com/desktop/install/windows-install/]]
+(Accessed 21 December 2023).
+Docker, Inc. (2024) Docker Hub - Develop faster. Run anywhere.. 
+Available at:[[https://hub.docker.com/]]
+(Accessed 21 December 2024).
+Gibb, T. (2011) How-To Geek. 
+Available at: [[https://www.howtogeek.com/73318/how-to-check-if-your-cpu-supports-second-level-address-translation-slat/]]
+(Accessed 21 December 2024).
+Google (2024) Chrome browser system requirements. 
+Available at: [[https://support.google.com/chrome/a/answer/7100626?hl=en]]
+(Accessed 21 December 2024).
+Kinda Code (2022) Docker Deskktop system requirements (Windows, macOS). 
+Available at: [[https://www.kindacode.com/article/docker-desktop-system-requirements-windows-macos/]]
+(Accessed 21 December 2024).
+Microsoft (2024) Microsoft Edge supported Operating Systems. 
+Available at: [[https://learn.microsoft.com/en-us/deployedge/microsoft-edge-supported-operating-systems]]
+(Accessed 21 December 2024).
+Mozilla (2024) Firefox System Requirements. 
+Available at: [[https://www.mozilla.org/en-US/firefox/133.0.3/system-requirements/]]
+(Accessed 21 December 2024).
+Render.com (2024) Render - Your fastest path to production. 
+Available at: [[https://render.com/]]
+(Accessed 21 December 2024).
 
 
 
