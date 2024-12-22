@@ -1,4 +1,4 @@
-Welcome to the Dissertation-Smart-Home-Weather-Dashboard wiki!
+= Welcome to the Dissertation-Smart-Home-Weather-Dashboard wiki! =
 
 = [[Documentation|Click here for Documentation]] =
 = [[License|Click here for License Agreement]] =
