@@ -264,8 +264,7 @@ Figure 12 - Temperature in Fahrenheit
 
 ## Click the WEATHER button on the menu that appears.<img width="312" alt="Picture35" src="https://github.com/user-attachments/assets/4e5c42a8-05e2-45d4-898c-77ae9a5075e7" />Figure 34 - Select "Weather" on hamburger menu.
 
-# View the main weather dashboard – You will be able to see the following weather data:
-* Actual Temperature
+# View the main weather dashboard – You will be able to see the following weather data:* Actual Temperature
 * Feels Like Temperature
 * Weather Conditions
 * UV Index
@@ -278,6 +277,7 @@ Figure 12 - Temperature in Fahrenheit
 * Pollen Count for Tree, Weed and Grass pollen.
 * Visibility
 * Weather map (precipitation) with link to view more detailed weather maps.<img width="452" alt="Picture36" src="https://github.com/user-attachments/assets/372e7638-6a66-4de9-8cef-9ae9602981d7" />Figure 35 - Weather Dashboard page.<img width="452" alt="Picture37" src="https://github.com/user-attachments/assets/672733a0-6859-45cc-98f0-e3c7983467fd" />Figure 36 - Main weather dashboard. 
+
 
 
 
