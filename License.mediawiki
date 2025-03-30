@@ -1,5 +1,5 @@
 = License Agreement in A Nutshell =
-You must comply with the following permissions, conditions and limitations when using, managing, downloading, installing, setting up, distributing, deploying, or modifying the Task Management System as stated in the table below in accordance with the open-source GNU Affero General Public License Agreement. Failure to comply can result in legal action under U.K. law, international law, and local laws of your country where you are using this software.
+You must comply with the following permissions, conditions and limitations when using, managing, downloading, installing, setting up, distributing, deploying, or modifying the Smart House Weather Dashboard (DiSH Weather Dashboard) as stated in the table below in accordance with the open-source GNU Affero General Public License Agreement. Failure to comply can result in legal action under U.K. law, international law, and local laws of your country where you are using this software.
 
 
 {| class="wikitable"
